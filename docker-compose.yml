@@ -28,7 +28,7 @@ services:
     # reaches the port shares, edits and can delete the library) and start with
     # OPENMAIC_PUBLISH_ADDRESS=0.0.0.0 (or a specific interface address).
     ports:
-      - '${OPENMAIC_PUBLISH_ADDRESS:-127.0.0.1}:${OPENMAIC_PORT:-3000}:3000'
+      - '${OPENMAIC_PUBLISH_ADDRESS:-127.0.0.1}:${OPENMAIC_PORT:-3002}:3000'
     env_file:
       # Compose's defaults for this deployment (the bundled DATABASE_URL, the
       # single-user owner); .env.local is read after it, so a key set there

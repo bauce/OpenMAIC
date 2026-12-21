@@ -58,7 +58,7 @@ services:
     networks:
       - default # outbound internet (LLM/media provider APIs, etc.)
       - render # reach the render service over the isolated network
-      - cf-tunnel-net
+      - dokploy-network
     volumes:
       # Optional: the model configuration (copy openmaic.example.yml to
       # openmaic.yml first; a missing file would be mounted as a directory).

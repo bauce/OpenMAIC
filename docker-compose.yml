@@ -34,7 +34,7 @@ services:
       # single-user owner); .env.local is read after it, so a key set there
       # (for example an external DATABASE_URL) overrides the default.
       - docker-compose.defaults.env
-      #- .env.local
+      - .env.local
     depends_on:
       postgres:
         condition: service_healthy

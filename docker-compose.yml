@@ -191,8 +191,9 @@ networks:
   # can't use this shared network to reach the app.
   render:
     internal: true
-  cf-tunnel-net:
+  dokploy-network:
     external: true
+  
 
 volumes:
   openmaic-data:

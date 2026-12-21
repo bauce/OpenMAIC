@@ -83,7 +83,7 @@ COPY . .
 # derived from the container's memory limit; with it, this step completes under
 # a 1 GiB container limit. It bounds the JS heap only, not the step's total
 # memory, so it does not by itself prevent a host- or VM-level OOM.
-RUN NODE_OPTIONS=--max-old-space-size=1024 pnpm run build:packages
+RUN NODE_OPTIONS=--max-old-space-size=4096 pnpm run build:packages
 
 RUN pnpm build
 
